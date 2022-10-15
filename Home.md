@@ -1,0 +1,2 @@
+Welcome to the Java-Programming- wiki!
+Here I will taught you how to build your basic logic and to make your projects in the java language. Secondly, I will say that creating a logic is the main objective because the main difference in the languages is of syntex. You can see my github profile to make the basic programs.
