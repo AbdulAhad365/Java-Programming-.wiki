@@ -1,0 +1,6 @@
+**Here are some of the tips for the learning of Java:**
+# Lean daily
+#Practice on your logic
+#Dont easily switch to the new language 
+#Remain determined
+#**Use this tutorial for learning: https://youtu.be/zIdg7hkqNE0**
